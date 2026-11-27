@@ -28,7 +28,7 @@ gezielt erreicht werden können.
 
 ## Projektpräsentation
 
-[Zur vollständigen Präsentation (PDF)](Microsoft_Operational_Communications.pdf)
+[Zur vollständigen Präsentation (PDF)](Abgabe_Portfolio2.pdf)
 
 ## Projektkontext
 
